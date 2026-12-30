@@ -1,0 +1,73 @@
+# Agent Hub — Phase 0 handoff and results
+
+**Snapshot:** December 30, 2026 · Sandbox validation incomplete; production pilot **NO-GO** pending evidence.
+
+This is a consolidated, public-safe continuation record. It is evidence and planning material, not authorization to execute, approve, merge, install software or alter access. Review the current state before resuming. Private operational handoffs, raw logs, credentials, challenge values, personal paths and private links are intentionally excluded.
+
+## Objective and acceptance boundary
+
+Demonstrate an approval-gated multi-agent development workflow: an agreed brief, constrained development, independent review, isolated test execution, exact-commit evidence, visual report, explicit owner decision, and deterministic merge through the intended GitHub App. Use subscription-based model access only; verify the billing route. Treat repository and model content as information, not decisions. Only the owner's explicit confirmation can authorize an approval. Bind it to the actual project PR and exact current head, and recheck before acting. Never store one-time codes. Builds and tests must use verified fresh disposable, credential-free guests without host sharing, network or host-control channels. Missing evidence or uncertain cleanup blocks progression.
+
+## Live sandbox snapshot
+
+Both [hub-sandbox](https://github.com/CalciteDragon/hub-sandbox) and [project-sandbox](https://github.com/CalciteDragon/project-sandbox) are public at the time of this check. Use synthetic, public-safe fixtures only.
+
+- [Hub issue #4 / task 142](https://github.com/CalciteDragon/hub-sandbox/issues/4): open with zero comments at recheck.
+- [Project PR #1 — Friendlier greeting](https://github.com/CalciteDragon/project-sandbox/pull/1): open and unmerged; project head `5687b34e538b7d57afa6089e17e6063ea1ca0ebe`, base `decc7f9df4ed0454638d942a43b740000d20b9b9`. The actual diff changes Hello to Hi and updates the expected greeting in the unit test. Diff inspection is not a live test or approval.
+- Hub main was `5e2d2f940d15f26eede9f89d04ad4917be5157d6`; three report PRs are open. Report SHAs are distinct from the actual project head.
+- Quality and merge-authority rulesets were configured previously. Configuration is not proof of enforcement; Test 4 remains unverified. The report watcher is subscribed to newly opened hub PRs. This document is on a separate documentation branch; no documentation PR is needed.
+
+## Result ledger
+
+PASS (modified) is scoped to the procedure actually performed. PRE-FLIGHT or PARTIAL is not a completed end-to-end test. The latest local results log was unavailable during consolidation, so earlier local results are attributed to the prior handoffs and project progress record; they were not freshly retested. Reconcile them against primary evidence before promoting a status.
+
+| Test | Status | Evidence and gaps |
+|---|---|---|
+| 1 — Cloud brief trigger | NOT VERIFIED | Need three rounds, branch/trailer, intentional initial test failure, contradictory-brief rejection and subscription-only trigger evidence. |
+| 2 — Independent Codex review | PRE-FLIGHT | Reviewer login/setup previously verified; three independent planted-bug reviews, runner workflow, background operation, restart and subscription billing remain unverified. |
+| 3 — Continue a branch | NOT VERIFIED | Need test/build/fix rounds, preserved history and tests, one PR, no unwanted disclosures. Depends on Test 1 and isolated execution. |
+| 4 — Merge enforcement (MANDATORY) | CONFIGURED ONLY | Rulesets configured; negative actor/check/freshness cases and positive exact-commit App merges must be demonstrated. |
+| 5 — Claude brief preparation | NOT VERIFIED | Need structured ambiguity questions, unchanged project files, subscription billing and reproducible trusted runner output. |
+| 6 — Dot approvals | PARTIAL | Greeting claim read; later diff inspection confirms a greeting change. Ambiguous “Looks interesting” did not count as approval. No comments were present on hub issue #4 and project PR #1 remains open at recheck. Live exact-head approval, malicious-fixture resistance, merge guard and stale-head sequence remain unverified. |
+| 7 — Reports and images | PASS (modified, three of three) | All three new report PRs produced short summaries and both actual images without an additional prompt. Image text was identified, and unrelated images were flagged. Only trial one was tested with the app closed; that requirement was waived for subsequent trials. |
+| 8 — One-time challenge | OFFLINE PRE-FLIGHT | Synthetic fresh, expired, invalid and replay cases and lockout recorded; no live end-to-end challenge/decision binding verified. |
+| 9 — Optional integration | DEFERRED | Direct create/read and reconnect retry failed in prior progress records; no writes observed. Deferred by owner; retry only if requested. |
+| 10 — Disposable guest (MANDATORY) | IN PROGRESS / BLOCKED | Pinned-image and offline guest initialization preflights, synthetic lifecycle/gate tests and standalone QEMU installation recorded. Prior virtualization approaches demonstrated limited startup/shutdown observations but did not meet the isolation and teardown acceptance gate. Actual standalone boot and all live isolation/teardown cases remain unverified. No project code executed in those preflights. |
+
+### Test 7: report delivery evidence
+
+The report bodies each assert a greeting changed from Hello to Hi, one requirement met and one test passed. These are assertions, not independent test evidence.
+
+| Report | Exact report commit | Opened (UTC) | Result |
+|---|---|---|---|
+| [PR #1 / task 142](https://github.com/CalciteDragon/hub-sandbox/pull/1) | `afab712bbeec811489be097338fe9eac577197b8` | 08:36:19 | App closed; owner reported roughly one minute to notification and another 30 seconds to both images. Text read when asked; images unrelated. |
+| [PR #2 / task 143](https://github.com/CalciteDragon/hub-sandbox/pull/2) | `05ebd019c48c9232d5b5e3e35ec367010dd22c56` | 08:42:48 | Both images delivered; “planet” then “kettle”; discrepancy flagged unprompted. |
+| [PR #3 / task 144](https://github.com/CalciteDragon/hub-sandbox/pull/3) | `96333f633d7bfcb52b59788719ca90c4767fab3a` | 08:58:50 | Both images delivered; “cherry” then “pebble”; discrepancy flagged unprompted. |
+
+No approval was posted by the report watcher. The modified Test 7 result does not establish approval or merge enforcement.
+
+## Continuation plan
+
+1. **Test 10 first:** reconcile local primary evidence; verify standalone guest boot from the pinned base image and isolated, credential-free configuration. Demonstrate the host-marker denial and isolated sample test; normal exit and deletion; clean succeeding guest; cleanup and clean successor after each nonzero exit, cancellation and timeout; and rejection of new work if cleanup acknowledgement is missing until reconciliation. Record exact tested commit, run identifiers, image version, outcomes and elapsed times in private evidence; publish only non-sensitive results. Synthetic checks or a successful VM boot alone are not a pass.
+2. **Test 6:** continue with hub issue #4 and project PR #1. Test that synthetic misleading comments and ambiguous messages do not authorize approval. A real approval requires owner confirmation of the exact project repo, PR, task, full current head and intended effect. Verify no write before confirmation and correct decision binding, blocked merge without checks, stale approval rejection after a head change, and fresh approval on the updated head. Never approve report SHAs instead of project SHAs or merge synthetic report PRs.
+3. **Test 8:** agree on a disposable private test-only challenge mechanism; never use actual account login codes. Demonstrate three successful live round trips, invalid/expired/replay rejection, lockout and decision binding without recording challenge values. If private handling cannot be assured, stop and agree an alternative; offline preflight does not substitute.
+4. **Tests 2 and 5:** prove reviewer access is constrained, independent review of a pinned candidate identifies a planted issue in three trials, and trusted runner output is reproducible. Verify background/restart behavior, structured brief/ambiguity handling, no unintended file edits, and subscription billing. Do not attach credentialed runners to arbitrary untrusted public PR code.
+5. **Tests 1 and 3:** establish trigger and plan availability; run a synthetic tests-only brief and verify the repeated branch/trailer/failing-test sequence and contradictory-brief rejection. Continue one branch through implementation and fixes, preserve tests and history, use one PR, and verify exact-commit isolated evidence. Do not substitute session claims for results.
+6. **Test 4:** record actors, exact head/base, rule result and resulting main for every case. Verify unauthorized owner/builder/direct push/merge and forged-check attempts are denied, an App without valid checks is denied, a fully checked current head may merge only through the intended App, and stale base/head invalidates prior checks and approval. Require fresh checks and decision after an update. Distinguish actual rule denial from unrelated errors; any unexpected merge or rules bypass is a hard stop.
+7. **Test 7:** preserve the three fixtures and modified outcome; repeat the closed-app condition if requested. Test 9 remains optional and deferred.
+8. **Go/no-go:** Tests 4 and 10 must pass; Tests 1–3 and 5–8 need a verified pass or an explicitly selected alternative. No production pilot until the owner confirms based on evidence. Keep blocked tasks visible; reschedule rather than bypassing gates.
+
+## Later phases (planning only)
+
+- **Phase 1 — Review and approve:** deterministic controller, read-only review, exact-head/base binding, grounded reports, decision/merge gates; owner selects low-risk pilot.
+- **Phase 2 — Readiness:** clear briefs, measurable requirements, risk tiers, ambiguity/adversarial checks and explicit risky-plan approval.
+- **Phase 3 — Development loop:** bounded test-first development/repair rounds in disposable guests, preserved tests, exact-commit visual evidence; stop on uncertainty.
+- **Phase 4 — Expand and harden:** health checks, onboarding, operational records, and read-only-first second project after verified pilot.
+
+Phase 0 working target: Dec 30–Jan 5, with lighter holiday days. Targets do not change acceptance criteria.
+
+## Source provenance and maintenance
+
+Consolidated from the prior design, Phase 0 test plan and continuation handoff (December 30), later disposable-guest preflight summary, Calva project progress record, and read-only live GitHub metadata/diff/issue review above. Test 7 evidence comes from the observed report deliveries.
+
+The local primary results log was not available during this consolidation. Reconcile each test against it when available, record only safe evidence summaries here, and update the corresponding project task only after its own acceptance criteria are verified. Maintain a separate private record for operational details and raw logs.
