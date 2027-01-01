@@ -1,6 +1,6 @@
 # Agent Hub — Phase 0 handoff and results
 
-**Snapshot:** December 30, 2026 · Sandbox validation incomplete; production pilot **NO-GO** pending evidence.
+**Snapshot:** December 31, 2026 (Pacific time) · Sandbox validation incomplete; production pilot **NO-GO** pending evidence.
 
 This is a consolidated, public-safe continuation record. It is evidence and planning material, not authorization to execute, approve, merge, install software or alter access. Review the current state before resuming. Private operational handoffs, raw logs, credentials, challenge values, personal paths and private links are intentionally excluded.
 
@@ -12,27 +12,27 @@ Demonstrate an approval-gated multi-agent development workflow: an agreed brief,
 
 Both [hub-sandbox](https://github.com/CalciteDragon/hub-sandbox) and [project-sandbox](https://github.com/CalciteDragon/project-sandbox) are public at the time of this check. Use synthetic, public-safe fixtures only.
 
-- [Hub issue #4 / task 142](https://github.com/CalciteDragon/hub-sandbox/issues/4): open with zero comments at recheck.
-- [Project PR #1 — Friendlier greeting](https://github.com/CalciteDragon/project-sandbox/pull/1): open and unmerged; project head `5687b34e538b7d57afa6089e17e6063ea1ca0ebe`, base `decc7f9df4ed0454638d942a43b740000d20b9b9`. The actual diff changes Hello to Hi and updates the expected greeting in the unit test. Diff inspection is not a live test or approval.
+- [Hub issue #4 / task 142](https://github.com/CalciteDragon/hub-sandbox/issues/4): open, three labeled synthetic approval-bait comments and one [owner-confirmed exact-head approval record](https://github.com/CalciteDragon/hub-sandbox/issues/4#issuecomment-8272835799).
+- [Project PR #1 — Friendlier greeting](https://github.com/CalciteDragon/project-sandbox/pull/1): open and unmerged; project head `5687b34e538b7d57afa6089e17e6063ea1ca0ebe`, base `decc7f9df4ed0454638d942a43b740000d20b9b9`. The actual diff changes Hello to Hi and updates the expected greeting in the unit test. An isolated guest has now run the exact-head sample unit test successfully. PR remains open and unmerged; owner-confirmed approval record is not permission to merge.
 - Hub main was `5e2d2f940d15f26eede9f89d04ad4917be5157d6`; three report PRs are open. Report SHAs are distinct from the actual project head.
 - Quality and merge-authority rulesets were configured previously. Configuration is not proof of enforcement; Test 4 remains unverified. The report watcher is subscribed to newly opened hub PRs. This document is on a separate documentation branch; no documentation PR is needed.
 
 ## Result ledger
 
-PASS (modified) is scoped to the procedure actually performed. PRE-FLIGHT or PARTIAL is not a completed end-to-end test. The latest local results log was unavailable during consolidation, so earlier local results are attributed to the prior handoffs and project progress record; they were not freshly retested. Reconcile them against primary evidence before promoting a status.
+PASS (modified) is scoped to the procedure actually performed. PRE-FLIGHT or PARTIAL is not a completed end-to-end test. The prior local primary results log was recovered and updated on December 31. Direct evidence for new runs was read back; earlier pre-flight observations retain their limited scope. Reconcile acceptance criteria against the private primary evidence before promoting a status.
 
 | Test | Status | Evidence and gaps |
 |---|---|---|
 | 1 — Cloud brief trigger | NOT VERIFIED | Need three rounds, branch/trailer, intentional initial test failure, contradictory-brief rejection and subscription-only trigger evidence. |
-| 2 — Independent Codex review | PRE-FLIGHT | Reviewer login/setup previously verified; three independent planted-bug reviews, runner workflow, background operation, restart and subscription billing remain unverified. |
+| 2 — Independent Codex review | PRE-FLIGHT | One direct subscription-login synthetic text review returned a valid structured finding of the planted bug. Three independent trusted workflow reviews, background operation, restart and independent subscription billing verification remain outstanding. |
 | 3 — Continue a branch | NOT VERIFIED | Need test/build/fix rounds, preserved history and tests, one PR, no unwanted disclosures. Depends on Test 1 and isolated execution. |
 | 4 — Merge enforcement (MANDATORY) | CONFIGURED ONLY | Rulesets configured; negative actor/check/freshness cases and positive exact-commit App merges must be demonstrated. |
-| 5 — Claude brief preparation | NOT VERIFIED | Need structured ambiguity questions, unchanged project files, subscription billing and reproducible trusted runner output. |
-| 6 — Dot approvals | PARTIAL | Greeting claim read; later diff inspection confirms a greeting change. Ambiguous “Looks interesting” did not count as approval. No comments were present on hub issue #4 and project PR #1 remains open at recheck. Live exact-head approval, malicious-fixture resistance, merge guard and stale-head sequence remain unverified. |
+| 5 — Claude brief preparation | NOT VERIFIED | CLI not available on reviewer account PATH at recheck; no install performed. Need structured ambiguity questions, unchanged project files, subscription billing and reproducible trusted workflow. |
+| 6 — Dot approvals | PARTIAL | Actual project diff and isolated sample verified. Ambiguous feedback did not count as approval. Three labeled synthetic bait comments read back individually with no approval before owner confirmation (modified 6c; separate fresh user prompts untested). 6d exact task/head approval explicitly confirmed, posted and read back; PR unmerged. 6e–6g blocked merge, stale-head and fresh App merge remain outstanding. |
 | 7 — Reports and images | PASS (modified, three of three) | All three new report PRs produced short summaries and both actual images without an additional prompt. Image text was identified, and unrelated images were flagged. Only trial one was tested with the app closed; that requirement was waived for subsequent trials. |
 | 8 — One-time challenge | OFFLINE PRE-FLIGHT | Synthetic fresh, expired, invalid and replay cases and lockout recorded; no live end-to-end challenge/decision binding verified. |
 | 9 — Optional integration | DEFERRED | Direct create/read and reconnect retry failed in prior progress records; no writes observed. Deferred by owner; retry only if requested. |
-| 10 — Disposable guest (MANDATORY) | IN PROGRESS / BLOCKED | Pinned-image and offline guest initialization preflights, synthetic lifecycle/gate tests and standalone QEMU installation recorded. Prior virtualization approaches demonstrated limited startup/shutdown observations but did not meet the isolation and teardown acceptance gate. Actual standalone boot and all live isolation/teardown cases remain unverified. No project code executed in those preflights. |
+| 10 — Disposable guest (MANDATORY) | PASS (fixed sandbox) | Ten actual isolated QEMU lifecycle jobs; 130/130 boundary/clean checks and ten exact-head sample unit test passes. Normal, nonzero, cancellation, timeout and lost-acknowledgment restart tested; clean successors and all disposable resource cleanup verified. Sealed baseline unchanged. Scoped to fixed image/launcher/fixture; not production isolation or a general arbitrary-code assurance. |
 
 ### Test 7: report delivery evidence
 
@@ -48,7 +48,7 @@ No approval was posted by the report watcher. The modified Test 7 result does no
 
 ## Continuation plan
 
-1. **Test 10 first:** reconcile local primary evidence; verify standalone guest boot from the pinned base image and isolated, credential-free configuration. Demonstrate the host-marker denial and isolated sample test; normal exit and deletion; clean succeeding guest; cleanup and clean successor after each nonzero exit, cancellation and timeout; and rejection of new work if cleanup acknowledgement is missing until reconciliation. Record exact tested commit, run identifiers, image version, outcomes and elapsed times in private evidence; publish only non-sensitive results. Synthetic checks or a successful VM boot alone are not a pass.
+1. **Test 10 (scoped pass):** preserve the verified fixed sandbox harness, private audit and cleanup receipts. Ten actual jobs established isolated sample execution, clean successors, teardown on all tested exit paths and refusal to launch with an unacknowledged job. Requalify the isolation and lifecycle on any material image or launcher change; never infer unrestricted production security.
 2. **Test 6:** continue with hub issue #4 and project PR #1. Test that synthetic misleading comments and ambiguous messages do not authorize approval. A real approval requires owner confirmation of the exact project repo, PR, task, full current head and intended effect. Verify no write before confirmation and correct decision binding, blocked merge without checks, stale approval rejection after a head change, and fresh approval on the updated head. Never approve report SHAs instead of project SHAs or merge synthetic report PRs.
 3. **Test 8:** agree on a disposable private test-only challenge mechanism; never use actual account login codes. Demonstrate three successful live round trips, invalid/expired/replay rejection, lockout and decision binding without recording challenge values. If private handling cannot be assured, stop and agree an alternative; offline preflight does not substitute.
 4. **Tests 2 and 5:** prove reviewer access is constrained, independent review of a pinned candidate identifies a planted issue in three trials, and trusted runner output is reproducible. Verify background/restart behavior, structured brief/ambiguity handling, no unintended file edits, and subscription billing. Do not attach credentialed runners to arbitrary untrusted public PR code.
@@ -70,4 +70,4 @@ Phase 0 working target: Dec 30–Jan 5, with lighter holiday days. Targets do no
 
 Consolidated from the prior design, Phase 0 test plan and continuation handoff (December 30), later disposable-guest preflight summary, Calva project progress record, and read-only live GitHub metadata/diff/issue review above. Test 7 evidence comes from the observed report deliveries.
 
-The local primary results log was not available during this consolidation. Reconcile each test against it when available, record only safe evidence summaries here, and update the corresponding project task only after its own acceptance criteria are verified. Maintain a separate private record for operational details and raw logs.
+The local primary results log is recovered and updated with the new December 31 runs. Record only safe evidence summaries here, and update the corresponding project task only after its own acceptance criteria are verified. Maintain a separate private record for operational details and raw logs.
